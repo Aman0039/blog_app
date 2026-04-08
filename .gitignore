@@ -1,4 +1,16 @@
+# dependencies
 node_modules/
 
-#environment varible.
+#environment varibles.
 .env
+
+# logs
+logs/
+*.log
+
+# build output
+dist/
+build/
+
+# OS files
+.DS_Store
